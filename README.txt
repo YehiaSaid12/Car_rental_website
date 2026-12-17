@@ -1,5 +1,5 @@
 CAR RENTAL SYSTEM — XAMPP academic demo
-1. Copy the car_rental folder into XAMPP/htdocs (Windows: C:\xampp\htdocs).
+1_ Copy the car_rental folder into XAMPP/htdocs (Windows: C:\xampp\htdocs).
 2. Start Apache and MySQL in XAMPP.
 3. Open http://localhost/phpmyadmin and import database.sql once into a fresh database.
 4. Open http://localhost/car_rental/ in your browser.

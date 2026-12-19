@@ -1,0 +1,87 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font: 16px Arial,sans-serif;
+    background: #f2f5f8;
+    color: #243447;
+}
+header {
+    background: #17334d;
+    color: white;
+    padding: 20px 5%;
+}
+header h1 {
+    margin: 0 0 16px;
+}
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    align-items: center;
+}
+nav a {
+    color: white;
+}
+nav form {
+    margin: 0;
+}
+main {
+    margin: 25px auto;
+    width: 92%;
+    max-width: 1100px;
+    background: white;
+    padding: 24px;
+    border-radius: 8px;
+    overflow-x: auto;
+}
+form {
+    max-width: 480px;
+    margin-bottom: 20px;
+}
+label {
+    display: block;
+    margin: 12px 0;
+}
+input, select {
+    display: block;
+    width: 100%;
+    padding: 9px;
+    border: 1px solid #aab8c5;
+    border-radius: 4px;
+    margin-top: 5px;
+}
+button, .menu a {
+    background: #215c86;
+    color: white;
+    padding: 11px 16px;
+    border: 0;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+}
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+table {
+    border-collapse: collapse;
+    margin-top: 20px;
+    width: 100%;
+    font-size: 14px;
+}
+th,td {
+    border: 1px solid #d8e0e7;
+    padding: 9px;
+    text-align: left;
+}
+th {
+    background: #e8eff5;
+}
+.message {
+    background: #edf3fa;
+    padding: 12px;
+}
